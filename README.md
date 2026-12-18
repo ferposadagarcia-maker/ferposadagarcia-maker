@@ -4,7 +4,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:C0392B&height=200&section=header&text=Fernanda%20Posada&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer%20%C2%B7%20React%20%C2%B7%20TypeScript&descSize=18&descAlignY=58" alt="Fernanda Posada header" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=C0392B&center=true&vCenter=true&width=560&lines=Ex-fot%C3%B3grafa+%E2%86%92+desarrolladora+frontend;Donde+la+l%C3%B3gica+se+encuentra+con+la+creatividad;Construyendo+interfaces+con+React+y+TypeScript;Disponible+para+roles+remotos+o+h%C3%ADbridos" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=C0392B&center=true&vCenter=true&width=560&lines=Fot%C3%B3grafa+%E2%86%92+desarrolladora+frontend;Donde+la+l%C3%B3gica+se+encuentra+con+la+creatividad;Construyendo+interfaces+con+React+y+TypeScript;Disponible+para+roles+remotos+o+h%C3%ADbridos" alt="Typing SVG" />
 </a>
 
 <br/>
