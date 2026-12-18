@@ -19,13 +19,18 @@
 
 ## 🔴 Sobre mí · About me
 
+🎓 **Full Stack Developer** egresada de **Soy Henry** (800+ hrs) con especialización en **Frontend**, e **Inglés C1 Avanzado** (Certificado EF SET).
+
+🎨 Mi trasfondo en **Licenciatura en Artes Visuales** (fotografía) me otorga una sensibilidad especial para el **diseño UX/UI**, la arquitectura de información y la atención al detalle visual. Me apasiona transformar problemas complejos en aplicaciones web fluidas, intuitivas y estéticamente cuidadas.
+
+🧠 Concibo el código como una extensión del diseño: estructurado, limpio y fácil de mantener.
+
+📍 Busco formar parte de un equipo colaborativo donde pueda aportar desde el primer día en desarrollo Frontend / Full Stack, seguir aprendiendo y crear productos digitales con impacto real.
+
 | | |
 |---|---|
-| 🎞️ **Origen** | Artes Visuales (fotografía). Cambié a tech y me quedé por el lado creativo del código. |
-| 🎓 **Formación** | Full Stack Bootcamp en **Henry** (800+ hrs), especialización Frontend |
 | 💼 **Ahora** | Prácticas como soporte de interfaz en **Barberdog**: resuelvo issues de UI y funcionalidad en la migración de un sistema anterior |
 | 🌱 **Aprendiendo** | Next.js · NestJS |
-| 🗣️ **Idiomas** | Español (nativo) · English (C1) |
 | 📍 **Ubicación** | Guadalajara, México · remoto o híbrido |
 
 ---
